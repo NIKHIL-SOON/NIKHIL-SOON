@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.png" alt="Nikhil Moolya, full-stack developer" width="100%" />
+<img src="./banner.png" alt="Nikhil Moolya, software engineer" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=F59E0B&center=true&vCenter=true&width=700&lines=Software+Engineer;I+turn+problems+into+working+software;Design+it%2C+build+it%2C+ship+it" alt="What I do" />
 
@@ -16,12 +16,16 @@
 
 ## About
 
-2nd-year B.Tech CSE (AI) at Vedam School of Technology, Pune. I build full-stack web apps and ship them live, and I am currently looking for a remote part-time internship in full-stack or backend.
+I am a computer science student who does engineering, not just coding. That means deciding what to build, how the parts fit, what to trade off, and then getting it deployed and actually working.
 
-- 🔨 **Building:** full-stack apps with React, Node and Python
-- 🎯 **Focus:** backend APIs, deployment, and getting things actually live
+Most of my work is full-stack: React and Next.js on the front, Node and Python on the back, MongoDB and MySQL underneath, deployed on Render and Vercel.
+
+Three I have built: FlowLens, a workflow analysis tool built in a 24-hour hackathon; AuditAI, a solo build that audits what a team spends on AI tools; and Joga-Bonito, a game platform for a Smart India Hackathon problem statement.
+
 - 🧠 **Interested in:** agentic AI and how LLMs fit into products people use
 - 📍 Pune, India
+
+Open to part-time engineering work while I finish my degree.
 
 ---
 
