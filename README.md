@@ -76,7 +76,7 @@ A cognitive game platform for elderly dementia patients, built for a Smart India
 
 <div align="center">
 
-**Open to remote part-time internships, full-stack or backend.**
+**Open to part-time engineering work, full-stack or backend.**
 
 [nikhilmoolya2556@gmail.com](mailto:nikhilmoolya2556@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nikhilmoolya07/) · [X](https://x.com/Nikhil_Soon)
 
