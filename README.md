@@ -63,12 +63,8 @@ A cognitive game platform for elderly dementia patients, built for a Smart India
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=NIKHIL-SOON&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=NIKHIL-SOON&show_icons=true&hide_border=true&hide=stars,issues&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NIKHIL-SOON&layout=compact&hide_border=true&bg_color=0D1117&title_color=F59E0B&text_color=C9D1D9" alt="Most used languages" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com?user=NIKHIL-SOON&hide_border=true&background=0D1117&ring=F59E0B&fire=F59E0B&currStreakLabel=F59E0B&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak" />
 
 </div>
 
