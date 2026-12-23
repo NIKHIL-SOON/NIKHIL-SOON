@@ -6,9 +6,9 @@
 
 <br />
 
-<a href="https://www.linkedin.com/in/nikhilmoolya07/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/Nikhil_Soon" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="mailto:nikhilmoolya2556@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhilmoolya07/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Nikhil_Soon)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nikhilmoolya2556@gmail.com)
 
 </div>
 
@@ -74,6 +74,6 @@ A cognitive game platform for elderly dementia patients, built for a Smart India
 
 **Open to remote part-time internships, full-stack or backend.**
 
-<a href="mailto:nikhilmoolya2556@gmail.com" target="_blank">nikhilmoolya2556@gmail.com</a> · <a href="https://www.linkedin.com/in/nikhilmoolya07/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://x.com/Nikhil_Soon" target="_blank" rel="noopener">X</a>
+[nikhilmoolya2556@gmail.com](mailto:nikhilmoolya2556@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nikhilmoolya07/) · [X](https://x.com/Nikhil_Soon)
 
 </div>
