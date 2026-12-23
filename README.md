@@ -2,7 +2,7 @@
 
 <img src="./banner.png" alt="Nikhil Moolya, full-stack developer" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=F59E0B&center=true&vCenter=true&width=700&lines=2nd-year+B.Tech+CSE+(AI)+student;Full-stack+developer+%7C+React%2C+Node%2C+Python;I+build+and+ship+web+apps;Open+to+remote+internships" alt="What I do" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=F59E0B&center=true&vCenter=true&width=700&lines=2nd-year+B.Tech+CSE+(AI)+student;Full-stack+developer+%7C+React%2C+Node%2C+Python;I+build+and+ship+web+apps" alt="What I do" />
 
 <br />
 
